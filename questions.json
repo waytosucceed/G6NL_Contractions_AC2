@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": 1,
+    "question": "Which contraction is correct for \"they are\"?",
+    "options": ["The’ir", "There", "They're", "Theyr’e"],
+    "correct": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the contraction for \"would not\"?",
+    "options": ["Wouldn't", "Won't", "Willn't", "Wouldnt"],
+    "correct": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of these is not a correct contraction?",
+    "options": ["I'm", "You're", "We'ren't", "They've"],
+    "correct": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Which contraction is formed from \"she will\"?",
+    "options": ["She'll", "She'd", "She's", "Shew'll"],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which contraction is formed from \"could not\"?",
+    "options": ["Couldn't", "Could'nt", "Couldnt", "Coudn't"],
+    "correct": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "What does \"we've\" stand for?",
+    "options": ["We have", "We are", "We will", "We had"],
+    "correct": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which of these is not a correct contraction?",
+    "options": ["Doesn't", "Don't", "Aren't", "Amn't"],
+    "correct": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the contraction for \"they will\"?",
+    "options": ["They're", "They'll", "They'd", "They've"],
+    "correct": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which contraction means \"who is\" or \"who has\"?",
+    "options": ["Who's", "Whom's", "Who've", "Who'd"],
+    "correct": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of these is a correct contraction?",
+    "options": ["Why're", "When're", "How're", "All of the above"],
+    "correct": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "What is the contraction for \"he would\"?",
+    "options": ["He'd", "He'll", "He's", "Hed"],
+    "correct": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the correct contraction for \"we are not\"?",
+    "options": ["We'ren't", "We're not", "We aren't", "Wearen't"],
+    "correct": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Which contraction represents \"she is\" and \"she has\"?",
+    "options": ["She'll", "She'd", "She's", "Shes"],
+    "correct": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "What does the contraction \"it's\" represent?",
+    "options": ["It is", "It has", "It was", "Both a and b"],
+    "correct": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "Which contraction is formed from \"they have\"?",
+    "options": ["They're", "They've", "They'd", "Theyve"],
+    "correct": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "\"It's\" can mean both \"it is\" and \"it has.\"",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "\"Should've\" is a correct contraction for \"should have.\"",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "\"Your\" is a contraction of \"you are.\"",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "\"I'm\" is the only contraction for a subject pronoun + \"am.\"",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "\"Wouldn't\" is a contraction of \"would not.\"",
+    "options": ["True", "False"],
+    "correct": 0
+  }
+]
